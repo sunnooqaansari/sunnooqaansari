@@ -39,7 +39,6 @@
 
 ## 🚀 My Projects
 
-- 🌸 Birthday Invitation Website
 - 🚘 CarLuxe – Car Website Design
 - 💻 Web Development Practice Projects
 
